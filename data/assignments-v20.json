@@ -1,0 +1,82 @@
+{
+  "site": "https://hungergamesquiz.com/",
+  "unit": "assignment",
+  "window_start": "2026-11-12",
+  "window_end": "2026-12-11",
+  "denominator": 29645,
+  "definition": "Aggregate district assignments in the archived version 20 report. Repeat plays can count separately.",
+  "coverage_note": "The stored date range begins before this edition of the site launched on 2026-11-28. It does not represent 30 active days. The archive does not specify a time zone.",
+  "sampling": "Self-selected players. Results cannot represent the wider readership.",
+  "rows": [
+    {
+      "outcome": "District 11",
+      "count": 6279,
+      "share_pct": 21.2
+    },
+    {
+      "outcome": "District 12",
+      "count": 6019,
+      "share_pct": 20.3
+    },
+    {
+      "outcome": "District 6",
+      "count": 4704,
+      "share_pct": 15.9
+    },
+    {
+      "outcome": "District 13",
+      "count": 1839,
+      "share_pct": 6.2
+    },
+    {
+      "outcome": "District 5",
+      "count": 1541,
+      "share_pct": 5.2
+    },
+    {
+      "outcome": "District 7",
+      "count": 1447,
+      "share_pct": 4.9
+    },
+    {
+      "outcome": "District 10",
+      "count": 1293,
+      "share_pct": 4.4
+    },
+    {
+      "outcome": "District 1",
+      "count": 1238,
+      "share_pct": 4.2
+    },
+    {
+      "outcome": "District 9",
+      "count": 1175,
+      "share_pct": 4.0
+    },
+    {
+      "outcome": "District 4",
+      "count": 1047,
+      "share_pct": 3.5
+    },
+    {
+      "outcome": "District 3",
+      "count": 841,
+      "share_pct": 2.8
+    },
+    {
+      "outcome": "District 2",
+      "count": 831,
+      "share_pct": 2.8
+    },
+    {
+      "outcome": "Capitol",
+      "count": 785,
+      "share_pct": 2.6
+    },
+    {
+      "outcome": "District 8",
+      "count": 606,
+      "share_pct": 2.0
+    }
+  ]
+}

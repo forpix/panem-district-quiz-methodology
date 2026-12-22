@@ -1,0 +1,74 @@
+{
+  "site": "https://hungergamesquiz.com/",
+  "unit": "visitor",
+  "window_start": "2026-12-19",
+  "window_end": "2026-12-20",
+  "time_zone": "UTC+08:00",
+  "denominator": 672,
+  "starters": 805,
+  "definition": "One count per visitor who started and subsequently completed the quiz within these two calendar days. The source applied its clean-traffic filter.",
+  "grouping_note": "Other results combines Districts 2, 3 and 8. Their separate counts are unavailable in this visitor breakdown.",
+  "sampling": "Self-selected players. Results cannot represent the wider readership.",
+  "rows": [
+    {
+      "outcome": "District 11",
+      "count": 148,
+      "share_pct": 22.0
+    },
+    {
+      "outcome": "District 6",
+      "count": 110,
+      "share_pct": 16.4
+    },
+    {
+      "outcome": "District 12",
+      "count": 104,
+      "share_pct": 15.5
+    },
+    {
+      "outcome": "District 13",
+      "count": 55,
+      "share_pct": 8.2
+    },
+    {
+      "outcome": "District 4",
+      "count": 33,
+      "share_pct": 4.9
+    },
+    {
+      "outcome": "District 7",
+      "count": 33,
+      "share_pct": 4.9
+    },
+    {
+      "outcome": "District 1",
+      "count": 32,
+      "share_pct": 4.8
+    },
+    {
+      "outcome": "Capitol",
+      "count": 30,
+      "share_pct": 4.5
+    },
+    {
+      "outcome": "District 5",
+      "count": 28,
+      "share_pct": 4.2
+    },
+    {
+      "outcome": "District 10",
+      "count": 26,
+      "share_pct": 3.9
+    },
+    {
+      "outcome": "District 9",
+      "count": 22,
+      "share_pct": 3.3
+    },
+    {
+      "outcome": "Other results",
+      "count": 51,
+      "share_pct": 7.6
+    }
+  ]
+}
