@@ -121,7 +121,7 @@ Players chose whether to visit, finish, replay and include the extra outcomes. T
 
 ## Companion pages
 
-These pages are planned for the next website update and may return 404 until it goes live. The method and both datasets are available above.
+All three companion pages went live on December 22, 2026. The scoring method and both datasets are also available above.
 
 - [About the quiz and editorial approach](https://hungergamesquiz.com/about)
 - [Panem district distribution report](https://hungergamesquiz.com/panem-district-distribution-report)
